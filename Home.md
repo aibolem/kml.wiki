@@ -6,7 +6,6 @@ https://aibolem.github.io/kml/kml/index.html
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2baf0c4c-60d1-42d4-bc39-13137420e50b" />
 
 
-https://aibolem.github.io/kml/examples/leaflet-kmz_gridlayer.html
 
 # template of Ci_temp
 
