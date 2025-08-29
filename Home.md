@@ -1,5 +1,7 @@
 [Welcome to the kml wiki!](https://github.com/aibolem/kml/wiki/Home)
 
+lokalt: "L:\Clones_github\kmz"
+
 
 https://aibolem.github.io/kml/kml/index.html
 
