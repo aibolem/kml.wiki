@@ -21,7 +21,7 @@ https://github.com/barionleg/ABC_ub_particles/wiki
 
 ___
 
-Actually MOCKBA or Moscow are also Brain Chemie (ø'hjÄRNakemin) when listening to music, but view is from over, when in PARiS (SERVO) brain view is from A side. 
+Actually MOCKBA or Moscow are also Brain Chemie (ø'hjÄRNakemin) when listening to music, but view is from over side, when in PARiS (SERVO) brain view is from A side. 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/505828ee-2638-467e-a617-dec208caede8" />
 
