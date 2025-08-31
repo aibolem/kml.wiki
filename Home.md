@@ -3,7 +3,13 @@
 🧦 lokalt: "L:\Clones_github\kmz"
 
 
-https://aibolem.github.io/kml/kml/index.html
+now index.html to all MiNiATooPES (topografed miniatures of d'вÅ℞итектµR on mixed Physic Chemie d'wÅrdginal ₽_RussiAჼ & Translit)
+
+use usual search to find wisched ㅁrt'er, change between map types ...
+
+uRdattering medföljer strax 🔜 
+
+## https://aibolem.github.io/kml/kml/index.html
 
 ISOCAUNUC 
 
