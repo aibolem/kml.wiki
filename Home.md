@@ -25,12 +25,23 @@ Actually MOCKBA or Moscow are also Brain Chemie (ø'hjÄRNakemin) when listening
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/505828ee-2638-467e-a617-dec208caede8" />
 
+🔎 
+
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bee0d790-1bda-460f-b992-162fe0750abb" />
+
+MRT IMAgE of NERVIC ENdS of BRAiN in Colors 🧠 мозгОвАЯ АКтивность
+
+https://barionleg.github.io/ABC_ub_particles/embed/3index.html
+
+вообщетО вспÅмнил ноРР Д'ВАРгŒн²ОтYSK gœнОтиск вÄй мнАгО чАгО ... но как гОВАРдится оРошему сказчику классный слушатель нужен, да и рядом и на виду а не за кулисами илижек в суфлёрной ...
 
 [<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f117e661-0566-467d-89c3-a8c167f7bd2f" />
 ](https://barionleg.github.io/ABC_ub_particles/embed/3index.html)
 
-https://barionleg.github.io/ABC_ub_particles/embed/3index.html
+пожалуйста не искРивльяете сказанное, если чтО не поймёте спрашивайте меня, и не по пантомиме пж 
+
+ИРАКОЛЯR                                                                     
+
 ___
 
 Egypte [Pyramider](https://sv.wikipedia.org/wiki/Cheopspyramiden): Cheopspyramiden, Al Haram, Nazlet El-Semman.
