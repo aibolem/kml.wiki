@@ -11,7 +11,7 @@ ___
 
 https://aibolem.github.io/kml/kml/kml.html
 
-SERVO PARIS TWINDEX DBRhein (brain (hjÄRNa) when listening to music) 
+SidEViEW of SERVO PARIS TWINDEX DBRhein (brain (hjÄRNa) when listening to music) 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/19016b70-805e-4921-aa56-41d3270f674c" />
 
