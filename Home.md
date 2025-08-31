@@ -11,6 +11,10 @@ uRdattering medföljer strax 🔜
 
 ## https://aibolem.github.io/kml/kml/index.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e5ec38cd-b679-451e-851f-871acdadaaa9" />
+
+___
+
 ISOCAUNUC 
 
 # იზოტოპები CAucAsuS  нокЛиДес 
