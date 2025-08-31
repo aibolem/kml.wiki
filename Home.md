@@ -7,6 +7,27 @@ https://aibolem.github.io/kml/kml/index.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2baf0c4c-60d1-42d4-bc39-13137420e50b" />
 
+___
+
+https://aibolem.github.io/kml/kml/kml.html
+
+SERVO PARIS TWINDEX DBRhein (brain (hjÄRNa) when listening to music) 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/19016b70-805e-4921-aa56-41d3270f674c" />
+
+full Visualisation with created impulses: https://barionleg.github.io/ABC_ub_particles/saabc.html
+
+___
+
+
+
+___
+
+Egypte [Pyramider](https://sv.wikipedia.org/wiki/Cheopspyramiden): Cheopspyramiden, Al Haram, Nazlet El-Semman.
+
+Dedicated to my childhood classmates son Nuriko. 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4aff422f-e6f3-4135-acec-600c0c84c54c" />
 
 
 # template of Ci_temp
