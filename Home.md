@@ -65,8 +65,33 @@ Dedicated to my childhood classmates son Nuriko.
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4aff422f-e6f3-4135-acec-600c0c84c54c" />
 
+https://aibolem.github.io/kml/kml/kml.html
 
-# template of Ci_temp
+___
+___
+
+
+# based on template of Ci_temp
+
+# Actually I remembaering and made a few PERFORMANCES about s.c. "Time". There was a populist teory, that time is money .... I see things as they was projected and by my view we, who living on that SPACEKRAFT called Earth Planet ... Planet ar from ord (Nordic) or word Plantes ...  
+
+But we mooving in gen ... 
+
+When we mooving by plain or Trubalett or Tubåflow over ground, wich self mooving very fast, we have to count also pressure ... but about not now.
+
+I just show an interesting circles watches [Temphica](https://barionleg.github.io/colorbrewerY/Clock/temphica.html) ... will explain in future 
+
+[<img width="940" height="211" alt="image" src="https://github.com/user-attachments/assets/63b4698c-92a5-4328-a42e-aefe6abb6b66" />
+](https://barionleg.github.io/colorbrewerY/Clock/temphica.html)
+
+20250831
+
+Lee b.
+
+ლი ბ.
+
+___
+___
 
 # ci_temp_dond21 Retemplate
 
