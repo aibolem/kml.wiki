@@ -66,8 +66,22 @@ https://barionleg.github.io/ABC_ub_particles/embed/3index.html
 
 пожалуйста не искРивльяете сказанное, если чтО не поймёте спрашивайте меня, и не по пантомиме пж 
 
-ИРАКОЛЯR                                                                     
+ИРАКОЛЯR    
 
+___
+___
+
+https://aibolem.github.io/kml/kml/index.html
+      
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ad54e694-7ad4-4278-90b0-2cfe8ecc341f" />
+
+that all are d'bA℞gentig ЯRleemembærung sience [BARdos SKLJARიㄷ 991 - 942](https://it.wikipedia.org/wiki/Barda_Sclero), [Э_ㄷhArㄴㅌㅌ](https://ka.wikipedia.org/wiki/ერეკლე_II) (II ЭიhAкლი 1798 - 1720 ), [hICOLAY II IRACOЛЯR ИРАКОЛЯR, same NiKOLAY ღ₽uбЛиАჼsky](https://sv.wikipedia.org/wiki/Nikolaj_II_av_Ryssland) PomAhov От ©EAu РпОтАбЛе & Æㄷ'"'"'
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/36e5a21c-e0e7-46aa-880d-4aa4912e4593" />
+
+                                                           
+___
 ___
 
 Egypte [Pyramider](https://sv.wikipedia.org/wiki/Cheopspyramiden): Cheopspyramiden, Al Haram, Nazlet El-Semman.
