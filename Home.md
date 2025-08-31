@@ -5,9 +5,24 @@ lokalt: "L:\Clones_github\kmz"
 
 https://aibolem.github.io/kml/kml/index.html
 
+ISOCAUNUC 
+
+იზოტოპები CAucAsuS 🧦 нокЛиДес 
+
+ИзоометРиЯ наука видеть детали и чертить их в так называемом три Де. в моём сЛучае ДЗэ ... где баРп (вÅРп) Лёв 
+
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2baf0c4c-60d1-42d4-bc39-13137420e50b" />
 
+same thing are in MultiKLM too
+
+https://aibolem.github.io/kml/kml/kml.html
+
+
 ___
+
+https://aibolem.github.io/kml/kml/kml.html
+
+
 
 https://aibolem.github.io/kml/kml/kml.html
 
