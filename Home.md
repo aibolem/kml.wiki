@@ -2,6 +2,10 @@
 
 🧦 lokalt: "L:\Clones_github\kmz"
 
+L:\Clones_github\al_haram_piramydes\KML
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c3bc4a4f-2a8f-4cd0-9a33-ddc80429ab65" />
+
 
 now index.html to all MiNiATooPES (topografed miniatures of d'вÅ℞итектµR on mixed Physic Chemie d'wÅrdginal ₽_RussiAჼ & Translit)
 
@@ -10,6 +14,8 @@ use usual search to find wisched ㅁrt'er, change between map types ...
 uRdattering medföljer strax 🔜 
 
 ## https://aibolem.github.io/kml/kml/index.html
+
+
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e5ec38cd-b679-451e-851f-871acdadaaa9" />
 
