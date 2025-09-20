@@ -1,5 +1,8 @@
 [Welcome to the kml wiki!](https://github.com/aibolem/kml/wiki/Home)
 
+
+🌦 
+
 🧦 lokalt: "L:\Clones_github\kmz"
 
 L:\Clones_github\al_haram_piramydes\KML
