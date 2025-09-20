@@ -66,7 +66,7 @@ alt (by GeoGebra Classic 5):   Y = (-int((1 / 10 * M) + 7)) + c - 4715
 Springer-Verlag, Вена, Австрия.
 
 
-Alternative counts by GeoGebra 
+Alternative counts by GeoGebra by Irakli Bardavelid3e (Aibolem bArIOнЛЭg ComPoSARC {sience 1932 oldest kodwэвბevæЯR} inbanksnatoprad uoxyc)
 
 <img width="1205" height="715" alt="image" src="https://github.com/user-attachments/assets/50ce65a6-5003-4291-964a-dad5eabc2237" />
 
