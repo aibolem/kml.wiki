@@ -1,5 +1,6 @@
 [Julian_Date](https://gssc.esa.int/navipedia/index.php/Julian_Date)
 
+sample Zero Julian Ephemer is Date
 
 Юлианская дата 
 
