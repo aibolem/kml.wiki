@@ -1,13 +1,22 @@
 [Welcome to the kml wiki!](https://github.com/aibolem/kml/wiki/Home)
 
 
-🌦 
+# 🌦 
 
 🧦 lokalt: "L:\Clones_github\kmz"
 
 L:\Clones_github\al_haram_piramydes\KML
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c3bc4a4f-2a8f-4cd0-9a33-ddc80429ab65" />
+
+CloudB (cloub) KARA DENIZ (🖤 SVARTA HAVET) шавизгва 🏴󠁧󠁢󠁷󠁬󠁳󠁿 waveზღვა ⛍
+
+dB = deciBell
+
+C.MONET & Dzhanibekov V.A. old-door on ORBIT
+
+<img width="1365" height="745" alt="image" src="https://github.com/user-attachments/assets/76248f1f-71eb-4c60-84f6-906d6fe2bfb6" />
+
 
 
 now index.html to all MiNiATooPES (topografed miniatures of d'вÅ℞итектµR on mixed Physic Chemie d'wÅrdginal ₽_RussiAჼ & Translit)
