@@ -9,6 +9,8 @@ L:\Clones_github\al_haram_piramydes\KML
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c3bc4a4f-2a8f-4cd0-9a33-ddc80429ab65" />
 
+🔼 uPpdATEd ISOCAUNUC_SI IsotoPed'CaucasiAჼNuclides
+
 CloudB (cloub) KARA DENIZ (🖤 SVARTA HAVET) шавизгва 🏴󠁧󠁢󠁷󠁬󠁳󠁿 waveზღვა ⛍
 
 dB = deciBell
