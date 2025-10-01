@@ -3,6 +3,10 @@
 
 # 🌦 
 
+https://aibolem.github.io/kml/kml/index.html
+
+___
+
 🧦 lokalt: "L:\Clones_github\kmz"
 
 L:\Clones_github\al_haram_piramydes\KML
