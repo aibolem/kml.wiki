@@ -7,6 +7,20 @@ https://aibolem.github.io/kml/kml/index.html
 
 ___
 
+you can manipulate with that image layors, to put over C.MONET image ...
+
+so markered colored brain will longt on ground, after 8oblast then C.MONET
+
+8braiN_MOCKBAR.kml 
+
+8oblast_MOCKBAR.kml 
+
+MOC_Ci_Monet2.kml
+
+<img width="1362" height="714" alt="image" src="https://github.com/user-attachments/assets/eafcef37-8625-4734-80c4-b1bfc74a522b" />
+
+
+
 🧦 lokalt: "L:\Clones_github\kmz"
 
 L:\Clones_github\al_haram_piramydes\KML
