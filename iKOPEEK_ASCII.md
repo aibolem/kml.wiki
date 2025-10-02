@@ -1,9 +1,14 @@
-ㅡ
+[ㅡ
+
 ㅈ
+
 ㅁ
+
 ㅔ
+
 ㄸ
-ㅈ
+
+ㅈ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
 ```
 ㅡ
