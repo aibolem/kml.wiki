@@ -52,4 +52,31 @@ ___
 </tr>
 </tbody></table>
 
+___
+___
 
+[<img width="1024" height="576" alt="Subway2-1024x576" src="https://github.com/user-attachments/assets/2a9e7244-5206-4b10-833b-271cab642979" />
+](https://en.wikipedia.org/wiki/Seoul_National_University_station)
+
+
+
+
+<img width="4313" height="4315" alt="image" src="https://github.com/user-attachments/assets/c91bfff0-c7c5-4bef-a4fd-47464b93791c" />
+
+Existing
+
+<img width="269" height="228" alt="image" src="https://github.com/user-attachments/assets/e7acc10b-093f-4fea-ac16-acad5b219aa4" />
+
+Improved
+
+<img width="329" height="228" alt="image" src="https://github.com/user-attachments/assets/0f63b49c-6542-408e-8bf9-8fb94051f650" />
+
+<html>
+
+Before
+
+<img width="300" height="328" alt="image" src="https://github.com/user-attachments/assets/9fe89ba8-d56d-4df2-bcba-972a78e0df49" />
+
+After
+
+<img width="267" height="328" alt="image" src="https://github.com/user-attachments/assets/25e79e30-cfad-43a1-9a01-c24365414a4f" />
