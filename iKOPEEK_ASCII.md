@@ -79,4 +79,36 @@ Before
 
 After
 
+Hangang river
+
 <img width="267" height="328" alt="image" src="https://github.com/user-attachments/assets/25e79e30-cfad-43a1-9a01-c24365414a4f" />
+
+Yellow See
+
+<img width="225" height="328" alt="image" src="https://github.com/user-attachments/assets/b6ef23ee-d7e8-46c1-a7ec-9c379afcc4b6" />
+
+The redesigned intuitive map features: location markings of geographical information.
+
+Before
+
+<img width="300" height="235" alt="image" src="https://github.com/user-attachments/assets/7f9fb209-eb33-426a-a3c0-1c9d7d58c5ca" />
+
+
+After
+
+<img width="360" height="235" alt="image" src="https://github.com/user-attachments/assets/78540616-f0fe-4aa9-a795-912e30765d3b" />
+
+
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/654e08d7-8089-4949-8f3d-7830103ad6ee" />
+
+
+ამ დროს: НА ОПУШКЕ ЛЕСÅВ🆗
+
+☠ ЯК.ВОД  (KRAuHE OTPABЛЁHHი"н🍶)
+
+იНимик МЕНДЕЛЁВ  🐰 РЛАу ВОу
+
+<img width="248" height="64" alt="image" src="https://github.com/user-attachments/assets/fe240782-626c-481c-ab3d-87e725dc0464" />
+
