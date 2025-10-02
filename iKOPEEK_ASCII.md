@@ -107,14 +107,18 @@ ANNONCE ГРЕВА а может и GRUVA*
 
 *GRUVA
 
-⛏ = Kyrka
+⛏ = Kyrka, Кирка
 
-⛪ MAGASAN PÅ MAGAdAN, sönst 🚸 ASTRO SKOLAN med KASERNE på andra sidan; nu då är så kallad УДО условно доссрочно освабаждённые 🧒 у диетологОB
+Курка другое, например От 🍒 ВишнიЯბ ⚷ c'KiRSCHEN.
+
+⛪ 
+
+MAGASAN PÅ MAGAdAN, sönst 🚸 ASTRO SKOLAN med "KASERNE" (jag vet ej hur ska jag skriva det. He3HAuKA незнайка) på andra sidan; nu då är så kallad УДО условно доссрочно освабаждённые 🧒 у диетологОB гОстьАРвайтер (besöchiArbeit Äd = Äducackion)
 
 засевшых в школах Роксии и вообще в ЧАГАРА СИВАЕРИЯ и СуჼАРнიЯRblЛо 💽 💿 (SuNARNyjarblÅ 💽 ck)
 
 
-ამ დროს: НА ОПУШКЕ ЛЕСÅВ🆗
+ამ დროს: НА ОПУШКЕ ЛЕСÅВ🆗 TigA, där bor 🐅 🐯 Ти "ГРЁВ" = იт 🎁 
 
 ☠ ЯК.ВОД  (KRAuHE OTPABЛЁHHი"н🍶)
 
