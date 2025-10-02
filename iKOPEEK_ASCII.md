@@ -1,14 +1,14 @@
-[ㅡ
+[ㅡ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
-ㅈ
+[ㅈ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
-ㅁ
+[ㅁ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
-ㅔ
+[ㅔ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
-ㄸ
+[ㄸ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
-ㅈ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
+[ㅈ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
 ```
 ㅡ
