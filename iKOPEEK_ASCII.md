@@ -55,6 +55,11 @@ ___
 ___
 ___
 
+[mutube](https://www.youtube.com/watch?v=BheBbnWtaRc)
+
+[<img width="619" height="275" alt="image" src="https://github.com/user-attachments/assets/feaf6a2f-0971-45c6-a9d2-4f6ae57128db" />
+](https://www.youtube.com/watch?v=BheBbnWtaRc)
+
 [<img width="1024" height="576" alt="Subway2-1024x576" src="https://github.com/user-attachments/assets/2a9e7244-5206-4b10-833b-271cab642979" />
 ](https://en.wikipedia.org/wiki/Seoul_National_University_station)
 
@@ -158,7 +163,9 @@ there is bit different to understand me because I talk on several enade linguage
 
 გახსოვდეთ ი ფორმის ცხენის ნალს თუ მავთულს დავახვევთ და ელექტრომაგნიტად გამოვიყენებთ ის ცირკულირბულ ელექტრონებს  დაიტოვებს და რაღაც პერიოდი მაგნიტი იქნება, განსხვავებით U ფორმის მეტალი.  ელექრო u მაგნიტური კი როგორც ატყობთ მიერთებული კონტაქტი აქვს. ჰერაკლოგლიფები გამოყენებული Physic Chemie მოიცავს მრავალ ალფაბეტს სხვადასხვა პროცესების გამოსახატავად, სადაც ქართულ ზოგიერთ სიმბოლოს მედიატორის როლი აკისრია როგორც ბირთვულ ნუკლეარულ გარემოს აღწერაში, აგრეთვე სხვა ე.წ. მზის სისტემებთან კავშირისა თუ ლევიტაციის გარემოებში და მოხარული ვიქნები თუ ჩემი კლასსტერების მეგობარ ამხანაგები აღმოაჩენენ თავიანთ საგანძურებს, რომლებიც არა მხოლოდ ეროვნული და პლანეტარული თუ მზის სისტემის მნიშვნელობა აქვთ, არამედ ზოგად გალაქტიკური, სადაც 255 000 000 პლანეტარული ე.წ. წელი = 1 гОД GALAXIEd 🌌
 
-МеРЗКИЙ Ли
+
+
+[МеРЗКИЙ Ли](https://maps.vlasenko.net/?lat=51.61&lon=136.69&addmap2=smtm1000&s=&addmap1=smtm200)
 
 
 
