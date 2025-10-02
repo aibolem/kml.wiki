@@ -10,13 +10,6 @@
 
 [ㅈ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
-```
-ㅡ
-ㅈ
-ㅁ
-
-```
-
 ___
 ___
 
