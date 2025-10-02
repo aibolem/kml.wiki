@@ -136,6 +136,26 @@ ICE ე.წ. ყინული, თუნდაც ანტარქტიკ�
 
 400 სხვა ЯRlიze სპეისკრაფტი კი აბსოლიტურად გენზეა გაწყობილი და არანაირი ბუტონებზე ტორების ჭერა ამაოა ...
 
+About 400 CONNECTEd SPACEKRAFTS:  https://aibolem.github.io/spacekit/examples/nearest_solar/index.html
+
+d3e model
+
+![image](https://github.com/user-attachments/assets/41079a2a-ba2b-480c-a5ca-4769c0658eb1)
+
+More About: Little movie captureb by me from different NASA kind programms of my d'bAPp (s.c. pappa)  https://barionleg.github.io/froide/
+
+or direct on "mutube" with multilang subtitles: https://youtu.be/rfg91sm0IBc
+
+in yellow kvadrat you see that SPACEKRAFT by uPp to 400 RlaNETs moving togeter in Galaxy Axels for each 🔵 circle equale lokal 255 000 000 JAhRES.
+
+So what are TEMPoS? T = Temperaturer %, ©° mm; E = energy ⛮ ; M = MASS; P = PRESSURE in  👽 (Alligen) BARS or EQuAlled 🛵 (JammaMoTO) Passcals ... S PARAboLiC VeQToRs around o, or ), or 8, what ewer ... so, only "bugs" can count distance and time for to count TEMPoS or so called SPEEd, wich actually är SPEEd'A or СРЕДА СРЁДЫ передвижения ... natural environment in wich movement are done ...🍩 
+ 
+<img width="1365" height="713" alt="image" src="https://github.com/user-attachments/assets/ba2ad582-bd87-47e8-9d2b-00f5621c8cbe" />
+
+
+there is bit different to understand me because I talk on several enade linguagens, but I hope you enjoy. 
+
+
 გახსოვდეთ ი ფორმის ცხენის ნალს თუ მავთულს დავახვევთ და ელექტრომაგნიტად გამოვიყენებთ ის ცირკულირბულ ელექტრონებს  დაიტოვებს და რაღაც პერიოდი მაგნიტი იქნება, განსხვავებით U ფორმის მეტალი.  ელექრო u მაგნიტური კი როგორც ატყობთ მიერთებული კონტაქტი აქვს. ჰერაკლოგლიფები გამოყენებული Physic Chemie მოიცავს მრავალ ალფაბეტს სხვადასხვა პროცესების გამოსახატავად, სადაც ქართულ ზოგიერთ სიმბოლოს მედიატორის როლი აკისრია როგორც ბირთვულ ნუკლეარულ გარემოს აღწერაში, აგრეთვე სხვა ე.წ. მზის სისტემებთან კავშირისა თუ ლევიტაციის გარემოებში და მოხარული ვიქნები თუ ჩემი კლასსტერების მეგობარ ამხანაგები აღმოაჩენენ თავიანთ საგანძურებს, რომლებიც არა მხოლოდ ეროვნული და პლანეტარული თუ მზის სისტემის მნიშვნელობა აქვთ, არამედ ზოგად გალაქტიკური, სადაც 255 000 000 პლანეტარული ე.წ. წელი = 1 гОД GALAXIEd 🌌
 
 МеРЗКИЙ Ли
