@@ -196,3 +196,13 @@ there is bit different to understand me because I talk on several enade linguage
 
 
 
+https://map.naver.com/p/entry/bus-station/106924?c=11.00,0,0,3,dh
+
+https://sketchfab.com/3d-models/small-elephant-statue-bc484343162a46698acb77f619b71bfc
+
+https://sketchfab.com/3d-models/elephant-5249d59f033143c59b879bf90cf01b38
+
+https://sketchfab.com/3d-models/indian-elephants-54c8769aa0474efe8da53b12bf7e0ed8
+
+https://engr.hanyang.ac.kr/eng/about/location.php
+
