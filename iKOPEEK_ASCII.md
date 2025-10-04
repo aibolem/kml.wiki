@@ -206,3 +206,4 @@ https://sketchfab.com/3d-models/indian-elephants-54c8769aa0474efe8da53b12bf7e0ed
 
 https://engr.hanyang.ac.kr/eng/about/location.php
 
+https://sketchfab.com/3d-models/elefant-klein99-auf-boden-0c3487ec17e84ee6a97fdb1ac74dfd67
