@@ -5,6 +5,18 @@
 
 https://aibolem.github.io/kml/kml/index.html
 
+
+🔜 STRAX på NASA wwwind:
+___
+
+look for Seoul Hanyang Campus in searchloop, arrive i KOREANSKA:  서울특별시 성동구 왕십리로 222 och click på det:
+
+tadaah: 
+
+better unchek radiobutton of TbIics_MenDeLёвი.kml to hide stratotable of Men'de'lёv 🍃 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/66f911db-2829-420c-b816-5cd302c8736b" />
+
 ___
 
 you can manipulate with that image layors, to put over C.MONET image ...
