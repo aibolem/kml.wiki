@@ -86,6 +86,8 @@ ___
 
 galee_gatez
 
+Address: 222 Wangsimni-ro, Seongdong-gu, Seoul 04763 (우) 04763 서울특별시 성동구 왕십리로 222
+
 ![Sucg](https://github.com/user-attachments/assets/db5f738f-df1b-4d35-94a8-fae4fa9b5828)
 
 <img width="1119" height="817" alt="CaMPuS_Ceuli_based_on_Head" src="https://github.com/user-attachments/assets/36c79868-bc15-4a23-9ed0-6495318e4cf3" />
@@ -96,6 +98,9 @@ galee_gatez
 
 ![IKOLAY_SCALL_PARK](https://github.com/user-attachments/assets/e30db743-d51e-41c2-963a-9c32c0f16d88)
 
+PÅMESTIÆ_Ci_KOREA (S°)
+
+<img width="773" height="453" alt="Nikolay_skall" src="https://github.com/user-attachments/assets/a67af7d8-dca8-42c3-ab5a-56e8ce142723" />
 
 ___
 ___
