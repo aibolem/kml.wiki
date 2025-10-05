@@ -48,7 +48,7 @@ look for Seoul Hanyang Campus in searchloop, arrive i KOREANSKA:  서울특별�
 
 tadaah: 
 
-
+better unchek radiobutton of TbIics_MenDeLёвი.kml to hide stratotable of Men'de'lёv 🍃
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/66f911db-2829-420c-b816-5cd302c8736b" />
 
