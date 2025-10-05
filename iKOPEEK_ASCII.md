@@ -39,15 +39,31 @@ ___
 ```
 ___
 
-🔜 STRAX:  iKOPEEK_ASCII_camPucunya_v-38.37_acidheadnuc_v-65.87  
+🔜 STRAX:  elefantastyicdenformap
 ___
 
 
 
+<img width="1365" height="717" alt="image" src="https://github.com/user-attachments/assets/cf2f2a12-f504-422f-a8cf-b86ce8e8df18" />
+
+
+
+___
+
+iKOPEEK_ASCII_camPucunya_v-38.37_acidheadnuc_v-65.87  
+___
+
+ange adresset: 222 Wangsimni-ro, Seongdong-gu, Seoul 04763 
+
+(우) 04763 서울특별시 성동구 왕십리로 222  { på (i)Koreiska }
+
+och click på de 🔗 länkar för att komma till det 🔝🅾graftyska RiTNingen JÅвÆ℞pLeeჼg  (Jowaerling) & elefantastyicdenformapkårtår
+
+ 
 <img width="1243" height="620" alt="image" src="https://github.com/user-attachments/assets/455e1e08-4949-4f6c-b41a-aa05f8990c11" />
 
 
-
+🔜 STRAX på wwwind NASA.
 
 
 
