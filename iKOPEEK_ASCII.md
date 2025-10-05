@@ -11,6 +11,8 @@
 [ㅈ](https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII)
 
 ___
+
+Seoul Hanyang Campus
 ___
 
 ```
