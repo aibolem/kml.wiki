@@ -38,6 +38,8 @@ ___
 
 ```
 ___
+
+🔜 STRAX:  iKOPEEK_ASCII_camPucunya_v-38.37_acidheadnuc_v-65.87  
 ___
 
 
