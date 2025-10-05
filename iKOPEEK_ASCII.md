@@ -44,7 +44,16 @@ ___
 🔜 STRAX:  elefantastyicdenformap
 ___
 
+look for Seoul Hanyang Campus in searchloop, arrive i KOREANSKA:  서울특별시 성동구 왕십리로 222 och click på det:
 
+tadaah: 
+
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/66f911db-2829-420c-b816-5cd302c8736b" />
+
+
+elgoog 3RAE .kmz image:
 
 <img width="1365" height="717" alt="image" src="https://github.com/user-attachments/assets/cf2f2a12-f504-422f-a8cf-b86ce8e8df18" />
 
