@@ -121,6 +121,20 @@ PÅMESTIÆ_Ci_KOREA (S°)
 ___
 ___
 
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/857fb5ee-e1c3-4291-9eae-b285f58b6868" />
+
+drㅎ. Aybolit (Aibolem) 🎶АйбоЛиm МЕЛОДИЯRლი ბ.
+
+Mozzart, Wolfgang Amadeus - requiem.mid  .miði $chule®
+
+https://youtu.be/RPYByh8Vxu0
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/6476f89e-5a38-4597-8a4d-f178d8392e6a" />
+
+
+___
+___
+
 [mutube](https://www.youtube.com/watch?v=BheBbnWtaRc)
 
 [<img width="619" height="275" alt="image" src="https://github.com/user-attachments/assets/feaf6a2f-0971-45c6-a9d2-4f6ae57128db" />
