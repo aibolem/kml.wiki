@@ -5,6 +5,12 @@
 
 https://aibolem.github.io/kml/kml/index.html
 
+Jupiter "orange_eye" on HiMALAYA CRATER (på besök)
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/73e2e68d-a9c1-4886-9264-64122ad7c391" />
+
+
 
 🔜 STRAX på NASA wwwind:
 ___
