@@ -7,10 +7,17 @@ https://aibolem.github.io/kml/kml/index.html
 
 Jupiter "orange_eye" on HiMALAYA CRATER (på besök)
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/15f652bc-99ad-447e-86c5-5712de2ccacb" />
+
+
 size & opacity to achive (google earth view)
 
+under Jupiter eye throught opacity (trancparency) possible to view "Greenland" glacier (see separate image without Jup.Eye)
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/15f652bc-99ad-447e-86c5-5712de2ccacb" />
+<img width="1363" height="745" alt="image" src="https://github.com/user-attachments/assets/5e7cb22d-743e-48f7-bbc6-a2f45a5bfe2f" />
+
+
+
 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/73e2e68d-a9c1-4886-9264-64122ad7c391" />
