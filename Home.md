@@ -16,9 +16,13 @@ under Jupiter eye throught opacity (trancparency) possible to view "Greenland" g
 
 <img width="1363" height="745" alt="image" src="https://github.com/user-attachments/assets/5e7cb22d-743e-48f7-bbc6-a2f45a5bfe2f" />
 
+now without JupEye only "Greenland" glacier form of Crystall Shoe (Saga about Prinz & Cindarella with Crystall Shoe)
+
+<img width="1365" height="742" alt="image" src="https://github.com/user-attachments/assets/2cd3995e-7539-49a1-82c2-99261d172d63" />
 
 
 
+enlarged first version
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/73e2e68d-a9c1-4886-9264-64122ad7c391" />
 
