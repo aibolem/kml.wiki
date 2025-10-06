@@ -7,6 +7,11 @@ https://aibolem.github.io/kml/kml/index.html
 
 Jupiter "orange_eye" on HiMALAYA CRATER (på besök)
 
+size & opacity to achive (google earth view)
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/15f652bc-99ad-447e-86c5-5712de2ccacb" />
+
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/73e2e68d-a9c1-4886-9264-64122ad7c391" />
 
