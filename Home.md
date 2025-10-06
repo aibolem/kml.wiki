@@ -5,6 +5,8 @@
 
 https://aibolem.github.io/kml/kml/index.html
 
+[HiMALAYA wiki exibition page](https://github.com/aibolem/kml/wiki/HiMALAYA)
+
 https://aibolem.github.io/kml/kml/himalaya.html
 
 Jupiter "orange_eye" on HiMALAYA CRATER (på besök)
