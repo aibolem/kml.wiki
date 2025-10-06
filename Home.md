@@ -5,6 +5,8 @@
 
 https://aibolem.github.io/kml/kml/index.html
 
+https://aibolem.github.io/kml/kml/himalaya.html
+
 Jupiter "orange_eye" on HiMALAYA CRATER (på besök)
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/15f652bc-99ad-447e-86c5-5712de2ccacb" />
