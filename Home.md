@@ -20,6 +20,9 @@ now without JupEye only "Greenland" glacier form of Crystall Shoe (Saga about Pr
 
 <img width="1365" height="742" alt="image" src="https://github.com/user-attachments/assets/2cd3995e-7539-49a1-82c2-99261d172d63" />
 
+Original Crater View without adds
+
+<img width="1365" height="744" alt="image" src="https://github.com/user-attachments/assets/c5ee13d6-a8b1-4c11-8dc5-d8aaf7c91de8" />
 
 
 enlarged first version
