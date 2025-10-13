@@ -2,6 +2,8 @@
 
 ʞↄ ck 💽 
 
+AuтОЯR: иРА.ß.
+
 https://aibolem.github.io/kml/kml/moscow.html
 
 Combination of a few d'Bideer
