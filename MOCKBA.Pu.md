@@ -4,10 +4,26 @@
 
 https://aibolem.github.io/kml/kml/moscow.html
 
+Combination of a few d'Bideer
+
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9a7ed10b-71a4-4ed5-a9ce-c103e475ff3f" />
+
+numbared colors of brain districts at time of listening of Classic МЕЛОДИЯRლი 🎶 MOCIK. Mus_i_cA 🐭☁ 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9bfcbc4b-1832-4049-ac31-fa48ce9e6e2c" />
 
 barelieff MOCKBARiver SiLoett C.MONET with ИЗВЕСТЬ_иR (ИЗВЕСТИЯ) Tidninen
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/403c5215-73b1-4302-8596-312f54e540a7" />
+
+Musical districts of MOCiKBARußIჼ
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2f4e4451-6342-40b8-9216-d820fbb0426a" />
+
+endless TbIiC Meeting 9 APRIL be3 music at very strange coordinates: see 🥕 below
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1bce6593-0c80-467b-9823-2a8bd87fb145" />
+
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9a2bb519-8494-456c-87ab-da03c53e61b2" />
