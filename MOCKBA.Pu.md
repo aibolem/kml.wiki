@@ -28,7 +28,7 @@ endless TbIiC Meeting 9 APRIL be3 music at very strange coordinates: see 🥕 be
 
 Акхоон с требованием передать мне мой 🏡 Дом hоЭРАКЛИс КОХи 
 
-
+data:image/svg+xml;charset=utf-8,<svg%20viewBox%3D"0%200%20283.46%20283.46"%20class%3D"h-12%20w-auto%20md%3Atranslate-y-0.5%20md%3Ah-16"%20xmlns%3D"http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg"><path%20fill%3D"%23ff0000"%20d%3D"M259.33%2C177.17h-27.41l51.54-77.36h-42.62l-52.36%2C77.36V99.81h-45.98v113.17h-4.89V99.81h-35.88v77.36H50.49%0A%09V39.31H0v204.85h50.49v-31.18h51.25v31.18h86.95v-31.18h51.01v31.18h35.56v-53.13c-0.15-4.11-1.66-7.42-4.53-9.94%0A%09S264.04%2C177.26%2C259.33%2C177.17z"><%2Fpath><%2Fsvg>
 
 https://www.heckler-koch.com/en
 
