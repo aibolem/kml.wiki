@@ -1,4 +1,6 @@
-[himalaya.html](https://aibolem.github.io/kml/kml/himalaya.html)
+[hიmalaya.html](https://aibolem.github.io/kml/kml/himalaya.html)
+
+сказал бы хай малая но Это про *mалую* вÅДу 
 
 https://aibolem.github.io/kml/kml/himalaya.html
 
