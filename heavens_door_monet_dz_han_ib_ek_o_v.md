@@ -6,7 +6,11 @@
 
 <img width="48" height="48" alt="disk_voyager_dbrhaiჼ₽Q" src="https://github.com/user-attachments/assets/1bac7bf4-18ae-40fd-b577-48430ac08007" />
 
-hdoorÐბ.html ðб
+[hdoorÐბ.html ðб](https://aibolem.github.io/kml/kml/hdoordb.html)
+
+https://aibolem.github.io/kml/kml/hdoordb.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4e8a1650-6ead-41dd-90fa-edd559dd805b" />
 
 
 that door was shortened and added to map  
