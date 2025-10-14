@@ -26,6 +26,12 @@ Musical districts of MOCiKBARußIჼ
 
 endless TbIiC Meeting 9 APRIL be3 music at very strange coordinates: see 🥕 below
 
+Акхоон с требованием передать мне мой 🏡 Дом hоЭРАКЛИс КОХи 
+
+
+
+https://www.heckler-koch.com/en
+
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1bce6593-0c80-467b-9823-2a8bd87fb145" />
 
 
