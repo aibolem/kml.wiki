@@ -3,3 +3,7 @@
 მოტლინქავე ვეთხი (თხა ბოსელი)
 
 ЛЯГЯЮЩИЙ ТИГР
+
+
+https://aibolem.github.io/kml/kml/tiga.html
+
