@@ -4,7 +4,7 @@
 
 # PRIVAS, FRANCE autorinna Cჼ, my like I.B. 🛰 📡  в ДЖИЗНЯХ 
 
-<img width="1146" height="1148" alt="disk_voyager_dbrhaiჼ₽Q" src="https://github.com/user-attachments/assets/1bac7bf4-18ae-40fd-b577-48430ac08007" />
+<img width="48" height="48" alt="disk_voyager_dbrhaiჼ₽Q" src="https://github.com/user-attachments/assets/1bac7bf4-18ae-40fd-b577-48430ac08007" />
 
 
 that door was shortened and added to map  
