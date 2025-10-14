@@ -1,5 +1,11 @@
 [Reavens_door_monet_d3_RAn_ib_Дубофф](https://github.com/aibolem/kml/wiki/heavens_door_monet_dz_han_ib_ek_o_v)
 
+![b-16437](https://github.com/user-attachments/assets/c91a597e-b197-4a37-84bc-db981b8a1549)
+
+PRIVAS, FRANCE.
+
+that door was shortened and added to map  
+
 h როგორც პატარა რ.
 
  ვისაც გახსოვთ ე.წ. სკოლის ანუ კაზარმის აქაურულად კაზერნიი კურსი. მე ვფიქრობ ან ჩემი პარანტის გენეტიკური სექვენსიის გამო გენეტიკურად ვიხსენებ, რომ high schoolan = LÄNS_LÄNSTIgs_high_shoole (ЛенсЛенстигсРигРДруЛи på ноРДиску) შესაძლოა ეხლანდელი სკოლის პირდაპირ მდგომი შენობაა (ჯერ მიმართულება არ განმისაძღვრია, შესაძლოა მიწისქვეშა ნაგებობებიც, ასე რომ მხილველის ფანტაზიას მივანდობ ამ საკითხის განსაძღვრას, თუმცა მახსოვს როგორ შეცვივდნენ гОстСтРОЙ. ეს რაღაც რუსულ პუსული არ გეგონოთ, ეგი ჩემი ბარდაველიДЗэ sience 928 roots Physic Chemie; ÅЛсо=Ålso hemie 🏡, himi, ХимиЯ, kemi, mm. მთავარია გახსოვდეთ სად და რა საკითხებში ერთდება ფიზიკა ქიმია და უდავოდ ბარიონ ნანო თუ ბირთვულ ნუკლიდერ, გაუ? sience big bÄNg, at that layout os multiples SPACE'S, when at first secondes of genesis created first barionic ... and three body effect began create Universe that layout or layer and it wery huge), რომელსაც ადრე თავზე ობსერვატორიაც ედგა და სავარაუდოდ მაჯლაჯუნები მუქთა ტყვიამფრქვევს დაადგავდნენ, რომ შეჭრილიყვნენ შემდგომ. 
