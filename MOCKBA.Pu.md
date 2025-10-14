@@ -29,3 +29,13 @@ endless TbIiC Meeting 9 APRIL be3 music at very strange coordinates: see 🥕 be
 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9a2bb519-8494-456c-87ab-da03c53e61b2" />
+
+
+https://www.facebook.com/sparkasse.de/
+
+d'PAR KB ёb.*
+
+*ёb = Jobb
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e8fc019b-ef2a-44be-843d-0854b48ed34a" />
+
