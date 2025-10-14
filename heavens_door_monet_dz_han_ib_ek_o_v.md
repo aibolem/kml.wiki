@@ -2,7 +2,7 @@
 
 ![b-16437](https://github.com/user-attachments/assets/c91a597e-b197-4a37-84bc-db981b8a1549)
 
-PRIVAS, FRANCE.
+# PRIVAS, FRANCE autorinna Cჼ, my like I.B. 🛰 📡  в ДЖИЗНЯХ 🧞‍♂️ 
 
 that door was shortened and added to map  
 
