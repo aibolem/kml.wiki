@@ -31,4 +31,4 @@ ___
 ___
 
 
-[円ჯგირაკლი ჼ ბუკვიცით, Ꙋ, ꙋ jenebit & ynnebit  ¥](https://ru.wikipedia.org/wiki/Буквица_(криптолингвистика)))
+[円ჯგირაკლი ჼ ბუკვიცით, Ꙋ, ꙋ jenebit & ynnebit  ¥, tygrikebit jugrikebit da shva ÅSPECTRum periodick ...](https://ru.wikipedia.org/wiki/Буквица_(криптолингвистика)))
