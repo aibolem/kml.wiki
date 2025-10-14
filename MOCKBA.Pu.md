@@ -39,3 +39,4 @@ d'PAR KB ёb.*
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e8fc019b-ef2a-44be-843d-0854b48ed34a" />
 
+https://www.facebook.com/photo?fbid=1236787848253462&set=pcb.1236793494919564
