@@ -27,3 +27,4 @@ Seoul [Hanyang University](https://www.hanyang.ac.kr/web/eng/seoul) ⛺ CAPus
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f35c0db6-c4da-4d62-a832-410933e0eee0" />
 
+extented: https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII
