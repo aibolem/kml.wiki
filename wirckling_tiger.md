@@ -1,4 +1,4 @@
-wirckling_tiger
+[wirckling_tiger](https://github.com/aibolem/kml/wiki/wirckling_tiger/)
 
 მოტლინქავე ვეთხი (თხა ბოსელი)
 
