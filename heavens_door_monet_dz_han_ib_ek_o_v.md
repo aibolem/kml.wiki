@@ -2,7 +2,7 @@
 
 ![b-16437](https://github.com/user-attachments/assets/c91a597e-b197-4a37-84bc-db981b8a1549)
 
-# PRIVAS, FRANCE autorinna Cჼ, my like I.B. 🛰 📡  в ДЖИЗНЯХ 
+# PRIVAS, FRANCE autorinna Cჼ {ჼↄ}, my like I.B. 🛰 📡  в ДЖИЗНЯХ ... 
 
 <img width="48" height="48" alt="disk_voyager_dbrhaiჼ₽Q" src="https://github.com/user-attachments/assets/1bac7bf4-18ae-40fd-b577-48430ac08007" />
 
