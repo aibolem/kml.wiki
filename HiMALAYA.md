@@ -19,6 +19,8 @@ Jupiter_eye_Voyager1 taked image puted on HimalAyA Crater
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/30b17438-dce4-483c-a9b0-ec5d4f63a8a6" />
 
+Grenland ХРустАЛЬнАЯ туфеЛЬкА 👠изначально пронзила аж плиту 🥙 и вырвался пар и дым 🚬 и затмило увсё, а над кратером 💯🗾Ла буря 🌯 и око бури было милениумами а тО и дольше ... как у Рисателья жу = игр на *Жuрuтер* почти как *Жипитавр* (чача) ... 
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bd69b51c-05b1-4d6b-b5aa-545ec93be2d0" />
 
 
