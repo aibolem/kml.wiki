@@ -26,11 +26,14 @@ Musical districts of MOCiKBARußIჼ
 
 endless TbIiC Meeting 9 APRIL be3 music at very strange coordinates: see 🥕 below
 
-Акхоон с требованием передать мне мой 🏡 Дом hоЭРАКЛИс КОХи 
+Акхоон с требованием передать мне мой 🏡 Дом hоЭРАКЛИс КОХи Abreviatured: heckler koch
+
+moc н сок гел ʞↄ ён = https://www.heckler-koch.com/en
+
+Mocikalische instrumenter
 
 <img width="50" height="50" href="https://raw.githubusercontent.com/barionleg/jabillar/refs/heads/gh-pages/hk.svg"/>
 
-https://www.heckler-koch.com/en
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1bce6593-0c80-467b-9823-2a8bd87fb145" />
 
