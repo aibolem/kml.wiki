@@ -1,5 +1,10 @@
 [Hიcolås](https://github.com/aibolem/kml/wiki/hicolad)
 
+იhÅ©°ლიЯ 
+
+<img width="1119" height="817" alt="CaMPuS_Ceuli_based_on_Head" src="https://github.com/user-attachments/assets/fb3dee9e-25ea-4b12-b5ac-d18f08213172" />
+
+
 Про нашегО ОбщегО ДЕД катОрый не умер а uPploaded tll Yttresстахунი 
 
 ЭтО егО 💀 нереп, 📿 четикв ... конечно мерский Дед узнал заранее и решил прикольнуться, иначе не хочу думать что стало стеми кто собирался сделать такое из за протеза зуб и хрусталлика 👁‍🗨 глаз ... ну про домик БАРДОВЫЙ КРЕМЛЬ в честь теплокровности с ДВАРПРЕКРЯСТНОЮ ПЛАЩАДЮ не грю ништа ...
@@ -61,3 +66,4 @@ Seoul [Hanyang University](https://www.hanyang.ac.kr/web/eng/seoul) ⛺ CAPus
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f35c0db6-c4da-4d62-a832-410933e0eee0" />
 
 extented: https://github.com/aibolem/kml/wiki/iKOPEEK_ASCII
+
