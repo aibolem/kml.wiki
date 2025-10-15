@@ -27,11 +27,15 @@ throught genetic remembæring we find out, that brain Chemie at time listening C
 
 So, that great view on human brain or PARIS'D'BRHAIN also could be a view of Elephant Trunk brain, deposed fronter of main "heart form" brain of
 
-Elephant, wich I guess are very similar of ordinary human GPSb or like we call Brains ...                  :
+Elephant, wich I guess are very similar of ordinary human GPSb or like we call Brains ...   at all I think Elephants are one of the last creature of 
+
+JURRASSIC PARK LA FONTAINg ⛲ 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/892fdeda-da3c-4fab-ae76-a305dc93f1fa" />
 
 
 PARIS TWINdex
+
+JoueшPiTER or Joue WRITER 🚽 THRONE LABS
 
 Lee d3e
