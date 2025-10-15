@@ -33,8 +33,11 @@ JURRASSIC PARK LA FONTAINg ⛲
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/892fdeda-da3c-4fab-ae76-a305dc93f1fa" />
 
-... juste: förstättning på MOCKBA.html
+... juste: förstättning på [MOCKBA.Pu](https://github.com/aibolem/kml/wiki/MOCKBA.Pu)
 
+OBS! when you read domain name like .ru or uP.  even .gov = vog. from word 💧 воДА = whater, so each domain not begins from periode . or from so called dot . so .ru = uR wich means uhR y.k.w.I.m? you know what I mean? NASA.gov = vog.ASAN or my remembared research made from enorm ☀ sun or (wave hole აი რად ეძახდნენ შავე ხვრელი) ljus 🔅 ⛈ h²o Clouds 🏁 matrix ...
+
+by the way in each ordinary car are mini chemicle reaqtor or reactor like you call in wich goes fission fuel, untill it explodes on atomic stage in absolutely controlled reaqtor so called Engine = ЭИigИЭ = ЭИiДИე ... because g in ikrilic or Cyrrilic are handwroted d ...
 
 PARIS TWINdex
 
