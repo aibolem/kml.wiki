@@ -36,6 +36,6 @@ JURRASSIC PARK LA FONTAINg ⛲
 
 PARIS TWINdex
 
-JoueшPiTER or Joue WRITER 🚽 THRONE LABS
+JoueшPiTER or Joue WRITER 🚽 THRONE LABS *idee of jalules pills to take at evening and at the morning when get on the wc throne all goes packed like "bratwürsts" y.k.w.I.m.? gau?! I guess it will be most Cleaner Jellule WC Throne made by Lafontaine Labs 🏴󠁧󠁢󠁷󠁬󠁳󠁿🔰🚾 named 📺 TVAЛЁТ = tfalёt = flyng TV Toilet whitout empty flaers ... we use for now ... why flaers or broschure? ok, in short: we bought budget Georgian (Tbilisi) made toapapper made from recycled newspappers, but I was able to read on it, sometimes also arriwed somewones picture on toapapper ... it was most ABC learnings toapapper ever I saw :)
 
 Lee d3e
