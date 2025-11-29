@@ -1,5 +1,7 @@
 [Welcome to the kml wiki!](https://github.com/aibolem/kml/wiki/Home)
 
+lokalt files: L:\Clones_github\kml-gh-pages\final_index_isocaunuc
+
 
 List of webb sites: 
 
