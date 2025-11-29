@@ -2,6 +2,8 @@
 
 lokalt files: L:\Clones_github\kml-gh-pages\final_index_isocaunuc
 
+https://bankn8iicsap.fandom.com/sv/wiki/Main_Page
+
 
 List of webb sites: 
 
