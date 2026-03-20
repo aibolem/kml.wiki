@@ -2,7 +2,12 @@
 
 ### drㅎ. Aybolit (Aibolem) 🎶АйбоЛиm МЕЛОДИЯRლი ბ.
 
-# 1932 DediCATEd тО frau Mutter MeгY Отт. [Composunarc/wiki](https://github.com/barionleg/Composunarc/wiki)
+# 1932 DediCATEd тО frau Mutter MeгY Отт. Gebürtstag 18 february [Composunarc/wiki](https://github.com/barionleg/Composunarc/wiki)
+
+... and not only ComPoSERS Union ...
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/acae5dd1-55d8-4d4f-ac7c-3d69e884722b" />](https://barionleg.github.io/Composunarc/index1b0e.html)
+
 
 ლი ბ.🔩 
 
