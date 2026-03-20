@@ -2,7 +2,7 @@
 
 ### drㅎ. Aybolit (Aibolem) 🎶АйбоЛиm МЕЛОДИЯRლი ბ.
 
-# 1932 DediCATEd тО frau Mutter MeгY Отт.
+# 1932 DediCATEd тО frau Mutter MeгY Отт. [Composunarc/wiki](https://github.com/barionleg/Composunarc/wiki)
 
 ლი ბ.🔩 
 
