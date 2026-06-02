@@ -4,17 +4,23 @@
 
 <img width="1067" height="600" alt="image" src="https://github.com/user-attachments/assets/290e01f3-5dfb-4b97-afc6-d7c6fec5d149" />
 
-#### bilder: [georgien.fr](https://georgien.fr/)        ⃣  unselected radio button: 
+#### bilder: [georgien.fr](https://georgien.fr/)
+
+        ⃣  unselected radio button: elefantastyicdenformap.kml
 
 <img width="1067" height="600" alt="Hicolad_II_Elephant_Korea_Seul" src="https://github.com/user-attachments/assets/6100db3d-29a2-4b5e-8aca-d54e06933880" />
 
-#### bilder: [georgien.fr](https://georgien.fr/)  ⃞ unselected radio button: 
+#### bilder: [georgien.fr](https://georgien.fr/)
+
+
+        ⃣  unselected radio button: 
 
 <img width="1067" height="600" alt="Hicolad_II_Uni_campus" src="https://github.com/user-attachments/assets/ff2edfcc-b98c-4632-a687-f2b7921539bc" />
 
-#### bilder: [georgien.fr](https://georgien.fr/)  ﾱ unselected radio button: 
+#### bilder: [georgien.fr](https://georgien.fr/)
 
 
+        ⃣  unselected radio button: 
 
 everything you read / heare are part of experiment STAЯRвÅРДс (WÅRds = words on simple translit) and could be wroten on distance by radiohuligans, sometimes I allow to tik on my 🎹 keabord; it could be also maschine "autosvarare" ... but not codes ... about it leider they can't anything ...
 
