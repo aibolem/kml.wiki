@@ -6,7 +6,7 @@
 
 #### bilder: [georgien.fr](https://georgien.fr/)
 
-        ⃣  unselected radio button: elefantastyicdenformap.kml
+      ⊠ unselected radio button: elefantastyicdenformap.kml
 
 <img width="1067" height="600" alt="Hicolad_II_Elephant_Korea_Seul" src="https://github.com/user-attachments/assets/6100db3d-29a2-4b5e-8aca-d54e06933880" />
 
