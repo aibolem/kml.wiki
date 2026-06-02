@@ -4,7 +4,7 @@
 
 <img width="1067" height="600" alt="image" src="https://github.com/user-attachments/assets/290e01f3-5dfb-4b97-afc6-d7c6fec5d149" />
 
-#### bilder: [georgien.fr](https://georgien.fr/) ⃣  unselected radio button: 
+#### bilder: [georgien.fr](https://georgien.fr/)        ⃣  unselected radio button: 
 
 <img width="1067" height="600" alt="Hicolad_II_Elephant_Korea_Seul" src="https://github.com/user-attachments/assets/6100db3d-29a2-4b5e-8aca-d54e06933880" />
 
