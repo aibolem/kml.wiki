@@ -1,10 +1,20 @@
 [Hიcolås](https://github.com/aibolem/kml/wiki/hicolad)
 
-
-<img width="910" height="540" alt="image" src="https://github.com/user-attachments/assets/5c08b5ef-111e-4d14-af5f-eb21040fee7d" />
-
-
 # https://aibolem.github.io/kml/kml/hicolad.html
+
+<img width="1067" height="600" alt="image" src="https://github.com/user-attachments/assets/290e01f3-5dfb-4b97-afc6-d7c6fec5d149" />
+
+#### bilder: [georgien.fr](https://georgien.fr/)
+
+<img width="1067" height="600" alt="Hicolad_II_Elephant_Korea_Seul" src="https://github.com/user-attachments/assets/6100db3d-29a2-4b5e-8aca-d54e06933880" />
+
+#### bilder: [georgien.fr](https://georgien.fr/)
+
+<img width="1067" height="600" alt="Hicolad_II_Uni_campus" src="https://github.com/user-attachments/assets/ff2edfcc-b98c-4632-a687-f2b7921539bc" />
+
+#### bilder: [georgien.fr](https://georgien.fr/)
+
+
 
 everything you read / heare are part of experiment STAЯRвÅРДс (WÅRds = words on simple translit) and could be wroten on distance by radiohuligans, sometimes I allow to tik on my 🎹 keabord; it could be also maschine "autosvarare" ... but not codes ... about it leider they can't anything ...
 
