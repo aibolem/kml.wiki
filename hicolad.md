@@ -21,7 +21,7 @@
 #### bilder: [georgien.fr](https://georgien.fr/)
 
 
-       ⊠ selected layers radio buttons: elefantastyicdenformap.kml &  camPucunya_v-38.37.kml & acidheadnuc_v-65.87.kml
+       ⊠ selected layer radio button: camPucunya_v-38.37.kml
 
 
 everything you read / heare are part of experiment STAЯRвÅРДс (WÅRds = words on simple translit) and could be wroten on distance by radiohuligans, sometimes I allow to tik on my 🎹 keabord; it could be also maschine "autosvarare" ... but not codes ... about it leider they can't anything ...
