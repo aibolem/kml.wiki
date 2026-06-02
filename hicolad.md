@@ -1,5 +1,11 @@
 [Hიcolås](https://github.com/aibolem/kml/wiki/hicolad)
 
+
+<img width="910" height="540" alt="image" src="https://github.com/user-attachments/assets/5c08b5ef-111e-4d14-af5f-eb21040fee7d" />
+
+
+# https://aibolem.github.io/kml/kml/hicolad.html
+
 everything you read / heare are part of experiment STAЯRвÅРДс (WÅRds = words on simple translit) and could be wroten on distance by radiohuligans, sometimes I allow to tik on my 🎹 keabord; it could be also maschine "autosvarare" ... but not codes ... about it leider they can't anything ...
 
 Hიcolås II მეფე თუ ეფემ? არც ერთი არც მეორე. გენეტიკური წინაპარი, ექიმი, მეცნიერი, და ბევრი რამ, რომლის ერთი ფსევდონიმად წოდებული ვითომ აქაოდა გამოიცნეს ვინაიდან ПрисаЛ занимался Присованием 📙 книга = A.g. INK = მელანიო თითქოს, რომელიც აი ემ ალენ არის ... ნორდიკულ რეგიონებში bläck ✒ ...
@@ -22,7 +28,7 @@ Physic Chemie & Å$₽€©тRunჼ = АДРЕС key Run ჼucli$ = Nuclide
 
 <img width="1119" height="817" alt="CaMPuS_Ceuli_based_on_Head" src="https://github.com/user-attachments/assets/fb3dee9e-25ea-4b12-b5ac-d18f08213172" />
 
-# https://aibolem.github.io/kml/kml/hicolad.html
+
 
 
 Про нашегО ОбщегО ДЕД катОрый не умер а uPploaded tll Yttresстахунი 
