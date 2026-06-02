@@ -6,21 +6,23 @@
 
 #### bilder: [georgien.fr](https://georgien.fr/)
 
-      ⊠ unselected radio button: elefantastyicdenformap.kml
+      ⊠ selected layers radio buttons: camPucunya_v-38.37.kml & acidheadnuc_v-65.87.kml
+
 
 <img width="1067" height="600" alt="Hicolad_II_Elephant_Korea_Seul" src="https://github.com/user-attachments/assets/6100db3d-29a2-4b5e-8aca-d54e06933880" />
 
 #### bilder: [georgien.fr](https://georgien.fr/)
 
 
-        ⃣  unselected radio button: 
+      ⊠ selected layers radio buttons : elefantastyicdenformap.kml &  camPucunya_v-38.37.kml & acidheadnuc_v-65.87.kml
 
 <img width="1067" height="600" alt="Hicolad_II_Uni_campus" src="https://github.com/user-attachments/assets/ff2edfcc-b98c-4632-a687-f2b7921539bc" />
 
 #### bilder: [georgien.fr](https://georgien.fr/)
 
 
-        ⃣  unselected radio button: 
+       ⊠ selected layers radio buttons: elefantastyicdenformap.kml &  camPucunya_v-38.37.kml & acidheadnuc_v-65.87.kml
+
 
 everything you read / heare are part of experiment STAЯRвÅРДс (WÅRds = words on simple translit) and could be wroten on distance by radiohuligans, sometimes I allow to tik on my 🎹 keabord; it could be also maschine "autosvarare" ... but not codes ... about it leider they can't anything ...
 
