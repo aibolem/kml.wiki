@@ -22,6 +22,8 @@ Physic Chemie & Å$₽€©тRunჼ = АДРЕС key Run ჼucli$ = Nuclide
 
 <img width="1119" height="817" alt="CaMPuS_Ceuli_based_on_Head" src="https://github.com/user-attachments/assets/fb3dee9e-25ea-4b12-b5ac-d18f08213172" />
 
+# https://aibolem.github.io/kml/kml/hicolad.html
+
 
 Про нашегО ОбщегО ДЕД катОрый не умер а uPploaded tll Yttresстахунი 
 
