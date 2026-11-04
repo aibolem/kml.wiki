@@ -93,7 +93,6 @@ MOC_Ci_Monet2.kml
 
 🧦 lokalt: "L:\Clones_github\kmz"
 
-L:\Clones_github\al_haram_piramydes\KML
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c3bc4a4f-2a8f-4cd0-9a33-ddc80429ab65" />
 
@@ -201,6 +200,8 @@ that all are d'bA℞gentig ЯRleemembærung sience [BARdos SKLJARიㄷ 991 - 94
                                                            
 ___
 ___
+
+L:\Clones_github\al_haram_piramydes\KML
 
 Egypte [Pyramider](https://sv.wikipedia.org/wiki/Cheopspyramiden): Cheopspyramiden, Al Haram, Nazlet El-Semman.
 
