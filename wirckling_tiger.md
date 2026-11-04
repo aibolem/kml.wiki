@@ -1,5 +1,7 @@
 [wirckling_tiger](https://github.com/aibolem/kml/wiki/wirckling_tiger/)
 
+"wriggling wrinkling tiger" :)
+
 მოტლინქავე ვეთხი (თხა ბოსელი)
 
 ЛЯГЯЮЩИЙ ТИГР
