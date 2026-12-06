@@ -1,5 +1,14 @@
 [MOCKBA.Pu uР.АВ.ꞰↃ ОhМ](https://github.com/aibolem/kml/wiki/MOCKBA.Pu)
 
+MOCKBAR wrtitten on Translit and it's about Classic Mocika (music)
+
+https://www.facebook.com/MOCKBAP/
+
+https://barionleg.github.io/leaflet.control.opacity/dph.html
+
+<img width="513" height="473" alt="image" src="https://github.com/user-attachments/assets/2797fc51-3c40-4f36-b75e-3a5196456c5c" />
+
+
 MOCKBA.Pu_uР.АВ.ꞰↃ_ОhМ⟨|||||||⟩MOCKBA.Pu_KML_ISOCAUNUC_mm
 
 uР.АВ.ꞰↃ_ОhМ⟨|||||||⟩MOCKBA.Pu_KML_ISOCAUNUC_mm
